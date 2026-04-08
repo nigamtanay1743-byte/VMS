@@ -93,8 +93,11 @@ function Visitors() {
     <br />
 
     Status: {v.status}  
+    <br />
     Entry: {v.entry_time}  
+    <br />
     Exit: {v.exit_time || "—"}
+    <br />
 
     {v.status === "IN" && (
       <button
